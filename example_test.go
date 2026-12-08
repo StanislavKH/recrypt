@@ -117,7 +117,7 @@ func ExampleScopedText() {
 	// Output: true true
 }
 
-func ExampleLastFour() {
+func ExampleScoped_BlindIndex() {
 	c, err := recrypt.New(exampleKey, recrypt.WithBlindIndexKey(exampleIndexKey))
 	if err != nil {
 		log.Fatal(err)
